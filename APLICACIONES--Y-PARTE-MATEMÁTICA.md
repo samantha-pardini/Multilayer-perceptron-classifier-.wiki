@@ -10,4 +10,11 @@
 * Los MLP son aproximadores de funciones universales como se muestra en el teorema de Cybenko[*], por lo que pueden usarse para crear modelos matemáticos mediante análisis de regresión. Como la clasificación es un caso particular de regresión cuando la variable de respuesta es categórica, los MLP son buenos algoritmos de clasificación.
 ---
 # PARTE MATEMÁTICA
-## APRENDIZAJE 
+### APRENDIZAJE   
+1. Se inicializan los pesos y umbrales (valores aleatorios próximos a 0).
+ 
+2. Se presenta un patrón "n" de entrenamiento y se propaga hacia la salida, obteniendo la salida de la red "y(n)" 
+
+3. Se evalúa el error cuadrático, "e(n)", cometido por la red para cada patrón. 
+
+4. Se aplica la Regla Delta Generalizada para modificar pesos y umbrales: Se calculan los valores "δ" para todas las neuronas de la capa de salida. Se calcula "δ" para el resto de neuronas, empezando por la última capa oculta y terminando en la capa de entrada. 
