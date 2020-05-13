@@ -18,3 +18,14 @@
 3. Se evalúa el error cuadrático, "e(n)", cometido por la red para cada patrón. 
 
 4. Se aplica la Regla Delta Generalizada para modificar pesos y umbrales: Se calculan los valores "δ" para todas las neuronas de la capa de salida. Se calcula "δ" para el resto de neuronas, empezando por la última capa oculta y terminando en la capa de entrada. 
+<br>
+<img src="https://github.com/samantha-pardini/Multilayer-perceptron-classifier-/blob/master/page_14.jpg" 
+alt="Title" width="40%">    
+
+5. Se repiten los pasos 2, 3 y 4 para todo el patrón de entrenamiento. 
+
+6. Se evalúa el error total de la red. 
+
+7. Se repite hasta alcanzar el error mínimo de entrenamiento, realizando "m" ciclos. Se pueden establecer otros criterios de parada:  
+El error del entrenamiento se estabilice.  
+El error de validación se estabilice.  El error de validación aumente. 
