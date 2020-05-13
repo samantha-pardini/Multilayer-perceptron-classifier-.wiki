@@ -5,6 +5,7 @@ Los MLP son redes dirigidas hacia adelante con una o más capas de nodos entre l
 * Perceptrón: Neurona artificial o unidad básica de inferencia en forma de discriminador lineal, a partir de lo cual se desarrolla un algoritmo capaz de generar un criterio para seleccionar un sub-grupo a partir de un grupo de componentes más grande.
 
 CAPAS
+
 Las capas pueden clasificarse en tres tipos:
 * Capa de entrada: Constituida por aquellas neuronas que introducen los patrones de entrada en la red. En estas neuronas no se produce procesamiento.
 * Capas ocultas: Formada por aquellas neuronas cuyas entradas provienen de capas anteriores y cuyas salidas pasan a neuronas de capas posteriores.
